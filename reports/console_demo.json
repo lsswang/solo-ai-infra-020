@@ -1,0 +1,69 @@
+{
+  "requestId": "REQ-20261210-001",
+  "receiptsRetained": [
+    "TA/F1/r1",
+    "TA/F2/r1",
+    "TB/F1/r1"
+  ],
+  "initialOrders": [
+    "WO-0001",
+    "WO-0002"
+  ],
+  "correction": {
+    "seq": 1,
+    "request_id": "REQ-20261210-001",
+    "component_uid": "W09",
+    "old_key": [
+      "TA",
+      "F1",
+      "W09"
+    ],
+    "new_key": [
+      "TB",
+      "F1",
+      "W09"
+    ],
+    "reason": "换班批次塔码录入错误，现场铭牌复核",
+    "at": "2026-12-10T09:00:00+08:00"
+  },
+  "taF1SlotAfterCorrection": "withdrawn",
+  "taF1ReissueBlockedReason": "TA/F1 2026-12-10 不可发单：当日档期已撤（构件 W09 真实归属更正至 TB/F1，当日记录待复核）",
+  "tbF1SlotStillOpen": true,
+  "taF2SlotStillOpen": true,
+  "newOrdersAfterCorrection": [
+    "WO-0003",
+    "WO-0004"
+  ],
+  "taF1CurrentComponents": [
+    "W01",
+    "W02",
+    "W03",
+    "W04",
+    "W05",
+    "W06",
+    "W07",
+    "W08"
+  ],
+  "tbF1CurrentComponents": [
+    "W01",
+    "W02",
+    "W03",
+    "W04",
+    "W05",
+    "W06",
+    "W07",
+    "W08",
+    "W09"
+  ],
+  "oldOrderTaF1V1": {
+    "woId": "WO-0001",
+    "tower": "TA",
+    "floor": "F1",
+    "revision": 1,
+    "snapshotStillHasTaW09": true,
+    "snapshotCount": 9
+  },
+  "ordersQueryTaF1V1": [
+    "WO-0001"
+  ]
+}

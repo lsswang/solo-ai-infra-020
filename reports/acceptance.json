@@ -1,0 +1,741 @@
+{
+  "task": "solo-ai-infra-020 老塔普查流式 JSON 核验",
+  "startedAt": "2026-12-10T10:14:52+08:00",
+  "finishedAt": "2026-12-10T10:14:56+08:00",
+  "environment": {
+    "python": "3.11.2",
+    "platform": "Linux-6.8.0-100-generic-aarch64-with-glibc2.36",
+    "machine": "aarch64",
+    "cpuCount": 8,
+    "cwd": "/workspace"
+  },
+  "thresholds": {
+    "roundSecondsMax": 28.0,
+    "rssBytesMax": 109051904,
+    "rssMiBMax": 104.0
+  },
+  "sample": {
+    "path": "/workspace/work/sample.json",
+    "bytes": 3959871,
+    "manifest": {
+      "towerCount": 10,
+      "towerFloorCount": 160,
+      "componentCount": 20000,
+      "seed": 20261210,
+      "longNoteLocations": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          7,
+          60
+        ],
+        [
+          4,
+          8,
+          50
+        ],
+        [
+          9,
+          15,
+          124
+        ]
+      ],
+      "designatedRecoveryFloor": [
+        4,
+        8
+      ],
+      "recoveryCutComponent": 50,
+      "longNoteBytes": 10240
+    }
+  },
+  "rounds": {
+    "1b": {
+      "mode": "1b",
+      "seed": 20261210,
+      "maxChunk": 4096,
+      "inputPath": "/workspace/work/sample.json",
+      "dataBytes": 3959871,
+      "chunkCount": 3959871,
+      "readSeconds": 0.002446,
+      "feedParseSeconds": 0.730877,
+      "elapsedSeconds": 0.733325,
+      "firstComponentVisibleSeconds": 0.00281,
+      "componentCount": 20000,
+      "receiptCount": 160,
+      "towerCount": 10,
+      "rssPeakBytes": 19456000,
+      "rssPeakMiB": 18.55,
+      "observedRssPeakBytes": 19456000,
+      "vmHwmBytes": 19005440,
+      "rusageMaxrssBytes": 99602432,
+      "rssLimitBytes": 109051904,
+      "python": "3.11.2"
+    },
+    "random": {
+      "mode": "random",
+      "seed": 20261210,
+      "maxChunk": 4096,
+      "inputPath": "/workspace/work/sample.json",
+      "dataBytes": 3959871,
+      "chunkCount": 1925,
+      "readSeconds": 0.001856,
+      "feedParseSeconds": 0.65278,
+      "elapsedSeconds": 0.654637,
+      "firstComponentVisibleSeconds": 0.002979,
+      "componentCount": 20000,
+      "receiptCount": 160,
+      "towerCount": 10,
+      "rssPeakBytes": 19509248,
+      "rssPeakMiB": 18.61,
+      "observedRssPeakBytes": 19509248,
+      "vmHwmBytes": 19005440,
+      "rusageMaxrssBytes": 99602432,
+      "rssLimitBytes": 109051904,
+      "python": "3.11.2"
+    }
+  },
+  "verifications": {
+    "1b": {
+      "ok": true,
+      "event_count": 20000,
+      "receipt_count": 160,
+      "tower_count": 10,
+      "errors": [],
+      "error_count": 0
+    },
+    "random": {
+      "ok": true,
+      "event_count": 20000,
+      "receipt_count": 160,
+      "tower_count": 10,
+      "errors": [],
+      "error_count": 0
+    }
+  },
+  "recovery": {
+    "floorRecovery": {
+      "cut_offset": 1796478,
+      "tower_id": "T05",
+      "tower_name": "老塔05",
+      "floor_id": "F09",
+      "floor_name": "9层",
+      "revision": 1,
+      "floor_start": 1786841,
+      "floor_end": 1821885,
+      "recovery_bytes_read": 35044,
+      "whole_file_bytes": 3959871,
+      "pass1_bytes_read": 1796478,
+      "pass1_unique_previews": 9050,
+      "pass1_keys": [
+        "W001",
+        "W002",
+        "W003",
+        "W004",
+        "W005",
+        "W006",
+        "W007",
+        "W008",
+        "W009",
+        "W010",
+        "W011",
+        "W012",
+        "W013",
+        "W014",
+        "W015",
+        "W016",
+        "W017",
+        "W018",
+        "W019",
+        "W020",
+        "W021",
+        "W022",
+        "W023",
+        "W024",
+        "W025",
+        "W026",
+        "W027",
+        "W028",
+        "W029",
+        "W030",
+        "W031",
+        "W032",
+        "W033",
+        "W034",
+        "W035",
+        "W036",
+        "W037",
+        "W038",
+        "W039",
+        "W040",
+        "W041",
+        "W042",
+        "W043",
+        "W044",
+        "W045",
+        "W046",
+        "W047",
+        "W048",
+        "W049",
+        "W050"
+      ],
+      "recovery_component_closes": 125,
+      "duplicates_suppressed": 50,
+      "new_previews_in_recovery": 75,
+      "final_floor_component_count": 125,
+      "receipt_id": "T05/F09/r1",
+      "receipt_component_count": 125,
+      "ok": true,
+      "checks": []
+    },
+    "towerBoundaryRecovery": {
+      "towerId": "T02",
+      "bytes_read": 391201,
+      "component_count": 2000,
+      "match": true,
+      "errors": [],
+      "floor_receipts": [
+        [
+          "T02",
+          "F01",
+          2
+        ],
+        [
+          "T02",
+          "F02",
+          3
+        ],
+        [
+          "T02",
+          "F03",
+          1
+        ],
+        [
+          "T02",
+          "F04",
+          2
+        ],
+        [
+          "T02",
+          "F05",
+          3
+        ],
+        [
+          "T02",
+          "F06",
+          1
+        ],
+        [
+          "T02",
+          "F07",
+          2
+        ],
+        [
+          "T02",
+          "F08",
+          3
+        ],
+        [
+          "T02",
+          "F09",
+          1
+        ],
+        [
+          "T02",
+          "F10",
+          2
+        ],
+        [
+          "T02",
+          "F11",
+          3
+        ],
+        [
+          "T02",
+          "F12",
+          1
+        ],
+        [
+          "T02",
+          "F13",
+          2
+        ],
+        [
+          "T02",
+          "F14",
+          3
+        ],
+        [
+          "T02",
+          "F15",
+          1
+        ],
+        [
+          "T02",
+          "F16",
+          2
+        ]
+      ],
+      "cross_tower_leak": false
+    },
+    "cutSelection": {
+      "cut": 1796478,
+      "floor": "T05/F09",
+      "componentIndex": 50
+    }
+  },
+  "consoleDemo": {
+    "requestId": "REQ-20261210-001",
+    "receiptsRetained": [
+      "TA/F1/r1",
+      "TA/F2/r1",
+      "TB/F1/r1"
+    ],
+    "initialOrders": [
+      "WO-0001",
+      "WO-0002"
+    ],
+    "correction": {
+      "seq": 1,
+      "request_id": "REQ-20261210-001",
+      "component_uid": "W09",
+      "old_key": [
+        "TA",
+        "F1",
+        "W09"
+      ],
+      "new_key": [
+        "TB",
+        "F1",
+        "W09"
+      ],
+      "reason": "换班批次塔码录入错误，现场铭牌复核",
+      "at": "2026-12-10T09:00:00+08:00"
+    },
+    "taF1SlotAfterCorrection": "withdrawn",
+    "taF1ReissueBlockedReason": "TA/F1 2026-12-10 不可发单：当日档期已撤（构件 W09 真实归属更正至 TB/F1，当日记录待复核）",
+    "tbF1SlotStillOpen": true,
+    "taF2SlotStillOpen": true,
+    "newOrdersAfterCorrection": [
+      "WO-0003",
+      "WO-0004"
+    ],
+    "taF1CurrentComponents": [
+      "W01",
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W07",
+      "W08"
+    ],
+    "tbF1CurrentComponents": [
+      "W01",
+      "W02",
+      "W03",
+      "W04",
+      "W05",
+      "W06",
+      "W07",
+      "W08",
+      "W09"
+    ],
+    "oldOrderTaF1V1": {
+      "woId": "WO-0001",
+      "tower": "TA",
+      "floor": "F1",
+      "revision": 1,
+      "snapshotStillHasTaW09": true,
+      "snapshotCount": 9
+    },
+    "ordersQueryTaF1V1": [
+      "WO-0001"
+    ]
+  },
+  "checks": [
+    {
+      "name": "sample_scale",
+      "ok": true,
+      "detail": {
+        "bytes": 3959871,
+        "towerCount": 10,
+        "towerFloorCount": 160,
+        "componentCount": 20000,
+        "seed": 20261210,
+        "longNoteLocations": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            7,
+            60
+          ],
+          [
+            4,
+            8,
+            50
+          ],
+          [
+            9,
+            15,
+            124
+          ]
+        ],
+        "designatedRecoveryFloor": [
+          4,
+          8
+        ],
+        "recoveryCutComponent": 50,
+        "longNoteBytes": 10240
+      }
+    },
+    {
+      "name": "reference_scale",
+      "ok": true,
+      "detail": {
+        "towers": 10,
+        "floors": 160,
+        "components": 20000
+      }
+    },
+    {
+      "name": "1b_matches_reference",
+      "ok": true,
+      "detail": {
+        "eventCount": 20000,
+        "errorCount": 0,
+        "errors": []
+      }
+    },
+    {
+      "name": "1b_counts",
+      "ok": true,
+      "detail": {
+        "components": 20000,
+        "receipts": 160,
+        "towers": 10
+      }
+    },
+    {
+      "name": "1b_time_under_28s",
+      "ok": true,
+      "detail": {
+        "elapsedSeconds": 0.733325,
+        "limitSeconds": 28.0
+      }
+    },
+    {
+      "name": "1b_rss_under_104MiB",
+      "ok": true,
+      "detail": {
+        "rssPeakBytes": 19456000,
+        "rssPeakMiB": 18.55,
+        "limitBytes": 109051904,
+        "observedRssPeakBytes": 19456000,
+        "vmHwmBytes": 19005440
+      }
+    },
+    {
+      "name": "1b_first_component_metric",
+      "ok": true,
+      "detail": {
+        "firstComponentVisibleSeconds": 0.00281
+      }
+    },
+    {
+      "name": "random_matches_reference",
+      "ok": true,
+      "detail": {
+        "eventCount": 20000,
+        "errorCount": 0,
+        "errors": []
+      }
+    },
+    {
+      "name": "random_counts",
+      "ok": true,
+      "detail": {
+        "components": 20000,
+        "receipts": 160,
+        "towers": 10
+      }
+    },
+    {
+      "name": "random_time_under_28s",
+      "ok": true,
+      "detail": {
+        "elapsedSeconds": 0.654637,
+        "limitSeconds": 28.0
+      }
+    },
+    {
+      "name": "random_rss_under_104MiB",
+      "ok": true,
+      "detail": {
+        "rssPeakBytes": 19509248,
+        "rssPeakMiB": 18.61,
+        "limitBytes": 109051904,
+        "observedRssPeakBytes": 19509248,
+        "vmHwmBytes": 19005440
+      }
+    },
+    {
+      "name": "random_first_component_metric",
+      "ok": true,
+      "detail": {
+        "firstComponentVisibleSeconds": 0.002979
+      }
+    },
+    {
+      "name": "floor_recovery_ok",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "floor_recovery_dedup",
+      "ok": true,
+      "detail": {
+        "duplicates": 50,
+        "new": 75,
+        "final": 125
+      }
+    },
+    {
+      "name": "floor_recovery_bytes_boundary_local",
+      "ok": true,
+      "detail": {
+        "recoveryBytesRead": 35044,
+        "floorSpan": [
+          1786841,
+          1821885
+        ],
+        "wholeFileBytes": 3959871
+      }
+    },
+    {
+      "name": "tower_boundary_recovery_no_misconnect",
+      "ok": true,
+      "detail": {
+        "towerId": "T02",
+        "bytesRead": 391201,
+        "componentCount": 2000,
+        "errors": []
+      }
+    },
+    {
+      "name": "console_narrative",
+      "ok": true,
+      "detail": {
+        "requestId": "REQ-20261210-001",
+        "receiptsRetained": [
+          "TA/F1/r1",
+          "TA/F2/r1",
+          "TB/F1/r1"
+        ],
+        "initialOrders": [
+          "WO-0001",
+          "WO-0002"
+        ],
+        "correction": {
+          "seq": 1,
+          "request_id": "REQ-20261210-001",
+          "component_uid": "W09",
+          "old_key": [
+            "TA",
+            "F1",
+            "W09"
+          ],
+          "new_key": [
+            "TB",
+            "F1",
+            "W09"
+          ],
+          "reason": "换班批次塔码录入错误，现场铭牌复核",
+          "at": "2026-12-10T09:00:00+08:00"
+        },
+        "taF1SlotAfterCorrection": "withdrawn",
+        "taF1ReissueBlockedReason": "TA/F1 2026-12-10 不可发单：当日档期已撤（构件 W09 真实归属更正至 TB/F1，当日记录待复核）",
+        "tbF1SlotStillOpen": true,
+        "taF2SlotStillOpen": true,
+        "newOrdersAfterCorrection": [
+          "WO-0003",
+          "WO-0004"
+        ],
+        "taF1CurrentComponents": [
+          "W01",
+          "W02",
+          "W03",
+          "W04",
+          "W05",
+          "W06",
+          "W07",
+          "W08"
+        ],
+        "tbF1CurrentComponents": [
+          "W01",
+          "W02",
+          "W03",
+          "W04",
+          "W05",
+          "W06",
+          "W07",
+          "W08",
+          "W09"
+        ],
+        "oldOrderTaF1V1": {
+          "woId": "WO-0001",
+          "tower": "TA",
+          "floor": "F1",
+          "revision": 1,
+          "snapshotStillHasTaW09": true,
+          "snapshotCount": 9
+        },
+        "ordersQueryTaF1V1": [
+          "WO-0001"
+        ]
+      }
+    }
+  ],
+  "steps": [
+    {
+      "module": "laota_survey.cli",
+      "args": [
+        "generate",
+        "--out",
+        "/workspace/work/sample.json"
+      ],
+      "returncode": 0,
+      "seconds": 0.088,
+      "stderr_tail": ""
+    },
+    {
+      "module": "laota_survey.cli",
+      "args": [
+        "reference",
+        "--input",
+        "/workspace/work/sample.json",
+        "--out",
+        "/workspace/work/reference.json"
+      ],
+      "returncode": 0,
+      "seconds": 1.336,
+      "stderr_tail": ""
+    },
+    {
+      "module": "laota_survey.bench_worker",
+      "args": [
+        "--input",
+        "/workspace/work/sample.json",
+        "--mode",
+        "1b",
+        "--out-components",
+        "/workspace/work/events_1b.jsonl",
+        "--out-receipts",
+        "/workspace/work/receipts_1b.jsonl",
+        "--out-towers",
+        "/workspace/work/towers_1b.jsonl",
+        "--metrics",
+        "/workspace/work/metrics_1b.json",
+        "--seed",
+        "20261210"
+      ],
+      "returncode": 0,
+      "seconds": 0.766,
+      "stderr_tail": ""
+    },
+    {
+      "module": "laota_survey.cli",
+      "args": [
+        "verify-rounds",
+        "--reference",
+        "/workspace/work/reference.json",
+        "--components",
+        "/workspace/work/events_1b.jsonl",
+        "--receipts",
+        "/workspace/work/receipts_1b.jsonl",
+        "--towers",
+        "/workspace/work/towers_1b.jsonl",
+        "--out",
+        "/workspace/work/verify_1b.json"
+      ],
+      "returncode": 0,
+      "seconds": 0.183,
+      "stderr_tail": ""
+    },
+    {
+      "module": "laota_survey.bench_worker",
+      "args": [
+        "--input",
+        "/workspace/work/sample.json",
+        "--mode",
+        "random",
+        "--out-components",
+        "/workspace/work/events_random.jsonl",
+        "--out-receipts",
+        "/workspace/work/receipts_random.jsonl",
+        "--out-towers",
+        "/workspace/work/towers_random.jsonl",
+        "--metrics",
+        "/workspace/work/metrics_random.json",
+        "--seed",
+        "20261210"
+      ],
+      "returncode": 0,
+      "seconds": 0.683,
+      "stderr_tail": ""
+    },
+    {
+      "module": "laota_survey.cli",
+      "args": [
+        "verify-rounds",
+        "--reference",
+        "/workspace/work/reference.json",
+        "--components",
+        "/workspace/work/events_random.jsonl",
+        "--receipts",
+        "/workspace/work/receipts_random.jsonl",
+        "--towers",
+        "/workspace/work/towers_random.jsonl",
+        "--out",
+        "/workspace/work/verify_random.json"
+      ],
+      "returncode": 0,
+      "seconds": 0.166,
+      "stderr_tail": ""
+    },
+    {
+      "module": "laota_survey.cli",
+      "args": [
+        "recovery",
+        "--input",
+        "/workspace/work/sample.json",
+        "--reference",
+        "/workspace/work/reference.json",
+        "--out",
+        "/workspace/work/recovery.json"
+      ],
+      "returncode": 0,
+      "seconds": 0.493,
+      "stderr_tail": ""
+    },
+    {
+      "module": "laota_survey.cli",
+      "args": [
+        "console-demo",
+        "--out",
+        "/workspace/reports/console_demo.json"
+      ],
+      "returncode": 0,
+      "seconds": 0.032,
+      "stderr_tail": ""
+    }
+  ],
+  "overallPass": true
+}
